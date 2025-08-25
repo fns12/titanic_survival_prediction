@@ -1,6 +1,6 @@
 # 🚢 Titanic Survival Prediction
 
-This project applies **machine learning and deep learning** techniques to predict passenger survival on the RMS Titanic disaster. Using the [Titanic dataset](https://www.kaggle.com/c/titanic), we explore data cleaning, feature engineering, model training, and evaluation to build predictive models.
+This project applies **machine learning and deep learning** techniques to predict passenger survival on the RMS Titanic disaster. Using the **Titanic dataset from kaggle**, we explore data cleaning, feature engineering, model training, and evaluation to build predictive models.
 
 ---
 
