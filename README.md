@@ -1,6 +1,11 @@
 # 🚢 Titanic Survival Prediction
 
-This project applies **machine learning and deep learning** techniques to predict passenger survival on the RMS Titanic disaster. Using the **Titanic dataset from kaggle**, we explore data cleaning, feature engineering, model training, and evaluation to build predictive models.
+![Python](https://img.shields.io/badge/Python-3.x-3776AB?logo=python&logoColor=white&style=for-the-badge)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white&style=for-the-badge)
+![XGBoost](https://img.shields.io/badge/XGBoost-189FDD?style=for-the-badge)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?logo=tensorflow&logoColor=white&style=for-the-badge)
+
+This project applies **machine learning and deep learning** techniques to predict passenger survival in the RMS Titanic disaster. Using the **Titanic dataset from Kaggle**, we explore data cleaning, feature engineering, model training, and evaluation to build predictive models.
 
 ---
 
@@ -10,13 +15,13 @@ This project applies **machine learning and deep learning** techniques to predic
 * **Target:** `Survived` (0 = No, 1 = Yes)
 * **Key Features:**
 
-  * `Pclass` – Passenger class (1st, 2nd, 3rd)
-  * `Sex` – Gender
-  * `Age` – Age in years (with missing values)
-  * `SibSp` – Siblings/Spouses aboard
-  * `Parch` – Parents/Children aboard
-  * `Fare` – Ticket price
-  * `Embarked` – Port of embarkation (C/Q/S)
+  * `Pclass`: passenger class (1st, 2nd, 3rd)
+  * `Sex`: gender
+  * `Age`: age in years (with missing values)
+  * `SibSp`: siblings/spouses aboard
+  * `Parch`: parents/children aboard
+  * `Fare`: ticket price
+  * `Embarked`: port of embarkation (C/Q/S)
 
 ---
 
@@ -64,7 +69,7 @@ This project applies **machine learning and deep learning** techniques to predic
 | SVM                 | 0.832               |
 | KNN                 | 0.804               |
 | Naive Bayes         | 0.782               |
-| **XGBoost (tuned)** | 0.855               |
+| **XGBoost (tuned)** | **0.855**           |
 | Stacking Ensemble   | 0.844               |
 | Neural Network      | \~0.81              |
 
@@ -81,6 +86,29 @@ This project applies **machine learning and deep learning** techniques to predic
 
 ---
 
+## 📂 Project Structure
+
+```
+titanic_survival_prediction/
+├── titanic.ipynb          # Preprocessing, feature engineering, models, evaluation
+├── Titanic-Dataset.csv    # Dataset
+└── README.md
+```
+
+---
+
+## 🚀 How to Run
+
+```bash
+git clone https://github.com/fns12/titanic_survival_prediction.git
+cd titanic_survival_prediction
+
+pip install pandas numpy matplotlib seaborn scikit-learn xgboost tensorflow jupyter
+jupyter notebook titanic.ipynb
+```
+
+---
+
 ## 🛠️ Tech Stack
 
 * **Python** (Pandas, NumPy, Matplotlib, Scikit-learn, XGBoost, TensorFlow/Keras)
@@ -94,3 +122,8 @@ This project applies **machine learning and deep learning** techniques to predic
 * Experiment with **cross-validation** and **ensemble blending**.
 * Deploy the best model with **Streamlit/Flask** for interactive predictions.
 
+---
+
+## 🔗 Related
+
+* [Titanic-Dataset-Analysis-with-PCA](https://github.com/fns12/Titanic-Dataset-Analysis-with-PCA): EDA and PCA on the same dataset.
